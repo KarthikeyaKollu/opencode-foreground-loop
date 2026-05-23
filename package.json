@@ -1,0 +1,39 @@
+{
+  "name": "opencode-foreground-loop",
+  "version": "0.1.0",
+  "description": "Opencode plugin that loops a prompt in the current TUI session — visible iterations, not background tasks. Inspired by Claude Code's /loop.",
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "loop",
+    "foreground",
+    "automation"
+  ],
+  "type": "module",
+  "main": "src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "files": [
+    "src",
+    "command",
+    "README.md",
+    "LICENSE"
+  ],
+  "peerDependencies": {
+    "@opencode-ai/plugin": ">=1.0.0"
+  },
+  "devDependencies": {
+    "@opencode-ai/plugin": "^1.4.7"
+  },
+  "license": "MIT",
+  "author": "Karthikeya Kollu",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KarthikeyaKollu/opencode-foreground-loop.git"
+  },
+  "bugs": {
+    "url": "https://github.com/KarthikeyaKollu/opencode-foreground-loop/issues"
+  },
+  "homepage": "https://github.com/KarthikeyaKollu/opencode-foreground-loop#readme"
+}
